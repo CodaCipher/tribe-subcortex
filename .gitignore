@@ -1,0 +1,31 @@
+# Local environments
+.venv/
+venv/
+env/
+__pycache__/
+.ipynb_checkpoints/
+
+# Colab / model caches
+cache/
+cache_subcortical/
+.cache/
+*.ckpt
+*.safetensors
+
+# Private or heavy local media/results
+videos/
+outputs/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.npy
+*.npz
+*.pkl
+*.csv
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
