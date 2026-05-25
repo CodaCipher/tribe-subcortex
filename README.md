@@ -2,8 +2,6 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CodaCipher/tribe-subcortex/blob/main/notebooks/tribe_subcortex.ipynb)
 
-Subcortical response analysis for video stimuli using TRIBE v2.
-
 TRIBE Subcortex extends the public TRIBE v2 demo into a focused Colab notebook for cortical prediction, deep-brain ROI activity, and subcortical response timelines.
 
 ## Features
