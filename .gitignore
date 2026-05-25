@@ -4,11 +4,15 @@ venv/
 env/
 __pycache__/
 .ipynb_checkpoints/
+.virtual_documents/
+.jupyter/
 
 # Colab / model caches
 cache/
 cache_subcortical/
 .cache/
+wandb/
+lightning_logs/
 *.ckpt
 *.safetensors
 

@@ -1,15 +1,16 @@
 # TRIBE Subcortex
 
-A Colab workflow for cortical prediction and subcortical response analysis with TRIBE v2.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CodaCipher/tribe-subcortex/blob/main/notebooks/tribe_subcortex.ipynb)
 
-TRIBE Subcortex extends the public TRIBE v2 demo into a focused analysis notebook for video stimuli, deep-brain ROI activity, and subcortical response timelines.
+Subcortical response analysis for video stimuli using TRIBE v2.
+
+TRIBE Subcortex extends the public TRIBE v2 demo into a focused Colab notebook for cortical prediction, deep-brain ROI activity, and subcortical response timelines.
 
 ## Features
 
 - Local video analysis in Google Colab
 - Cortical TRIBE v2 prediction and surface visualization
 - Subcortical prediction for response-related ROIs
-- Subcortical brain rendering with TRIBE's plotting stack
 - ROI dashboards for accumbens, amygdala, caudate, putamen, pallidum, thalamus, and hippocampus
 - Composite subcortical response scores over time
 - Hype vs release window comparison
